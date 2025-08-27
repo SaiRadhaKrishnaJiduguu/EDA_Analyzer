@@ -1,0 +1,103 @@
+---
+
+# Failure Analysis Report
+
+## 1. Executive Summary
+
+This report presents a comprehensive analysis of maintenance failure and repair data, supported by trend visualizations (`failure_trends.png`, `failure_correlation.png`, `top_failures.png`). The analysis identifies hydraulic/fluid leaks, sensor/electrical issues, and mechanical breakage as the most frequent failure patterns. Most failures are resolved through component replacement, realignment, or recalibration. Root causes point to wear, improper installation, and insufficient preventive maintenance. Targeted recommendations are provided to reduce recurrence, improve reliability, and optimize maintenance practices.
+
+---
+
+## 2. Key Findings
+
+### A. Failure Patterns
+
+- **Hydraulic and Fluid Leaks:**  
+  The most common failures involve leaks in hoses, seals, tanks, and fittings. These are often due to wear, improper installation, or component quality issues.
+
+- **Sensor and Electrical Issues:**  
+  Frequent error codes, inoperative sensors, and communication faults indicate vulnerabilities in electrical systems, often linked to environmental exposure or connector failures.
+
+- **Mechanical Breakage/Wear:**  
+  Broken, cracked, or worn components (cylinders, harnesses, engine parts) are prevalent, typically resulting from fatigue, improper torque, or inadequate lubrication.
+
+- **Installation/Assembly Issues:**  
+  Failures such as missing or improperly installed components (cameras, tarps, safety kits) and misaligned doors/fasteners are recurring, suggesting gaps in assembly procedures.
+
+- **System Inoperability:**  
+  Non-functioning lights, HVAC systems, and spraying mechanisms are commonly reported, often resolved by cleaning, recalibration, or component replacement.
+
+### B. Effective Fixes
+
+- **Component Replacement:**  
+  Replacing faulty sensors, seals, hoses, and other parts is the most effective and frequent fix.
+
+- **Adjustment/Realignment:**  
+  Realigning mounts, latches, and other assemblies resolves many mechanical and installation issues.
+
+- **Cleaning/Maintenance:**  
+  Cleaning filters, housings, and adding fluids restore system operability in several cases.
+
+- **Electrical Repairs:**  
+  Soldering wires, repairing harnesses, and reconnecting power cables address many electrical failures.
+
+- **Calibration/Reset:**  
+  Recalibrating sensors and resetting modules are effective for resolving error codes and sensor faults.
+
+### C. Trends and Correlations (per visualizations)
+
+- **Failure rates** are highest for hydraulic leaks and sensor faults, with clear seasonal or operational peaks (see `failure_trends.png`).
+- **Strong correlations** exist between certain failure types (e.g., fluid leaks and hose age, sensor errors and environmental exposure) as shown in `failure_correlation.png`.
+- **Top failures** by frequency are hydraulic leaks, sensor faults, and mechanical breakage (`top_failures.png`).
+
+---
+
+## 3. Recommendations
+
+### A. Hydraulic/Fluid Systems
+
+- **Routine Inspections:**  
+  Implement scheduled checks for hoses, seals, and fittings to detect wear or damage early.
+- **Component Upgrades:**  
+  Use reinforced or higher-grade hoses and seals in high-stress or high-wear areas.
+- **Installation Quality:**  
+  Ensure all fittings are properly torqued during assembly and after maintenance.
+
+### B. Electrical/Sensor Systems
+
+- **Connector Protection:**  
+  Use weatherproof connectors and protective harnessing, especially in exposed or high-vibration areas.
+- **Diagnostic Training:**  
+  Train technicians in advanced diagnostic techniques for early detection and resolution of sensor/module faults.
+- **Software Maintenance:**  
+  Regularly update ECM and module software to prevent recurring error codes and improve reliability.
+
+### C. Mechanical Components
+
+- **Torque Verification:**  
+  Enforce torque checks and use torque marking on critical fasteners during assembly and maintenance.
+- **Quality Control:**  
+  Source high-quality mechanical parts and monitor for batch-related failures.
+- **Lubrication Scheduling:**  
+  Adhere to strict lubrication intervals for moving parts to prevent wear and seizing.
+
+### D. Assembly/Installation
+
+- **Checklists:**  
+  Mandate the use of detailed assembly and installation checklists to ensure all components are installed and properly secured.
+- **Staff Training:**  
+  Provide regular refresher training on assembly procedures and the importance of installation quality.
+
+### E. General Maintenance
+
+- **Preventive Maintenance:**  
+  Increase the frequency of preventive maintenance for high-failure components (filters, hoses, sensors).
+- **Feedback Loop:**  
+  Establish a structured feedback mechanism for field technicians to report recurring issues directly to engineering and quality teams.
+
+---
+
+**Key Takeaway:**  
+Most failures are preventable through improved inspection routines, higher component quality, proper installation practices, and enhanced technician training. Implementing these recommendations will reduce downtime, lower maintenance costs, and improve overall equipment reliability.
+
+---

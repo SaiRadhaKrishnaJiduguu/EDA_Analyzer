@@ -1,0 +1,13 @@
+{
+  "message": "Analysis complete",
+  "files": {
+    "report": "failure_analysis_report.txt",
+    "result": "Analysis saved to maintenance_analysis_report.txt",
+    "visualizations": [
+      "failure_trends.png",
+      "failure_correlation.png",
+      "top_failures.png"
+    ]
+  }
+}
+ 
